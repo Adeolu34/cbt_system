@@ -1,4 +1,6 @@
 import mysql.connector as sql
+import utils.transport
+import utils.session
 class CBTSystem:
 
     def __init__(self, db_config):
